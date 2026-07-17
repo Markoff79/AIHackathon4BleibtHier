@@ -1,0 +1,151 @@
+ArtikelID;Artikelname;VK_Preis_EUR;MwSt_Satz_Prozent
+A001;Weizenmehl Type 405;0,89;7
+A002;Weizenmehl Type 1050;0,99;7
+A003;Dinkelmehl;2,09;7
+A004;Roggenmehl Type 1150;1,29;7
+A005;Zucker;1,49;7
+A006;Puderzucker;1,09;7
+A007;Brauner Zucker;2,29;7
+A008;Basmatireis;3,69;7
+A009;Langkornreis;2,29;7
+A010;Milchreis;2,49;7
+A011;Penne Nudeln;1,29;7
+A012;Spaghetti;1,29;7
+A013;Fusilli;1,39;7
+A014;Lasagneplatten;1,59;7
+A015;Haferflocken;1,09;7
+A016;Cornflakes;1,99;7
+A017;Müsli Früchte;3,39;7
+A018;Couscous;2,19;7
+A019;Rote Linsen;2,39;7
+A020;Kichererbsen getrocknet;2,09;7
+A021;Weiße Bohnen getrocknet;1,99;7
+A022;Speisestärke;0,99;7
+A023;Semmelbrösel;1,29;7
+A024;Grieß;1,29;7
+A025;Vollmilch 3,5%;1,19;7
+A026;Fettarme Milch 1,5%;1,19;7
+A027;Haltbare Milch 3,5%;1,29;7
+A028;Deutsche Markenbutter;2,59;7
+A029;Süßrahmbutter;2,79;7
+A030;Schlagsahne;1,09;7
+A031;Saure Sahne;0,79;7
+A032;Crème fraîche;1,29;7
+A033;Speisequark Magerstufe;1,29;7
+A034;Speisequark 40%;1,59;7
+A035;Naturjoghurt 3,5%;0,79;7
+A036;Fruchtjoghurt Erdbeere;0,59;7
+A037;Gouda jung;10,29;7
+A038;Gouda mittelalt;11,29;7
+A039;Emmentaler;12,39;7
+A040;Bergkäse;15,19;7
+A041;Mozzarella;0,99;7
+A042;Frischkäse Natur;1,49;7
+A043;Butterkäse;10,79;7
+A044;Camembert;1,89;7
+A045;Feta;2,09;7
+A046;Parmesan gerieben;3,29;7
+A047;Schmelzkäse Scheiben;1,79;7
+A048;Eier Größe M (10er);3,09;7
+A049;Eier Größe L (10er);3,59;7
+A050;Bio-Eier (6er);3,49;7
+A051;Tomaten;3,09;7
+A052;Cherrytomaten;1,69;7
+A053;Salatgurke;0,99;7
+A054;Kartoffeln festkochend;1,19;7
+A055;Kartoffeln mehligkochend;1,09;7
+A056;Zwiebeln;0,99;7
+A057;Rote Zwiebeln;1,29;7
+A058;Knoblauch;1,59;7
+A059;Möhren;1,19;7
+A060;Paprika rot;3,79;7
+A061;Paprika gelb;3,99;7
+A062;Zucchini;2,79;7
+A063;Aubergine;1,39;7
+A064;Brokkoli;1,69;7
+A065;Blumenkohl;1,89;7
+A066;Champignons;1,69;7
+A067;Eisbergsalat;1,39;7
+A068;Feldsalat;1,69;7
+A069;Spinat frisch;2,19;7
+A070;Lauch;2,39;7
+A071;Sellerie;1,69;7
+A072;Äpfel Elstar;2,19;7
+A073;Äpfel Gala;2,29;7
+A074;Bananen;1,89;7
+A075;Birnen;2,49;7
+A076;Orangen;2,29;7
+A077;Zitronen;2,79;7
+A078;Weintrauben hell;3,79;7
+A079;Erdbeeren;3,39;7
+A080;Heidelbeeren;2,59;7
+A081;Ananas;2,59;7
+A082;Avocado;1,59;7
+A083;Mango;2,09;7
+A084;Kiwi;3,59;7
+A085;Hähnchenbrustfilet;9,19;7
+A086;Hähnchenschenkel;4,99;7
+A087;Putenbrustfilet;10,09;7
+A088;Rinderhackfleisch;10,09;7
+A089;Gemischtes Hackfleisch;8,09;7
+A090;Schweineschnitzel;8,99;7
+A091;Schweinefilet;11,19;7
+A092;Rindergulasch;13,19;7
+A093;Rinderrouladen;14,29;7
+A094;Schweinebauch;6,59;7
+A095;Lammkoteletts;19,39;7
+A096;Gekochter Schinken;13,79;7
+A097;Salami;14,79;7
+A098;Lyoner;8,59;7
+A099;Leberwurst;9,69;7
+A100;Teewurst;12,09;7
+A101;Mortadella;9,19;7
+A102;Bratwurst roh;8,09;7
+A103;Wiener Würstchen;2,79;7
+A104;Bacon;2,39;7
+A105;Lachsfilet;22,49;7
+A106;Forellenfilet;18,59;7
+A107;Kabeljaufilet;17,89;7
+A108;Thunfisch in Dosen;1,99;7
+A109;Garnelen TK;6,09;7
+A110;Räucherlachs;3,89;7
+A111;Roggenmischbrot;2,89;7
+A112;Vollkornbrot;3,29;7
+A113;Toastbrot;1,69;7
+A114;Brötchen;0,59;7
+A115;Croissant;1,09;7
+A116;Baguette;1,39;7
+A117;Sonnenblumenöl;2,69;7
+A118;Rapsöl;2,79;7
+A119;Olivenöl nativ;8,59;7
+A120;Margarine;1,79;7
+A121;Kokosöl;5,09;7
+A122;Gehackte Tomaten Dose;1,29;7
+A123;Mais Dose;1,39;7
+A124;Erbsen Dose;1,29;7
+A125;Kidneybohnen Dose;1,49;7
+A126;Tomatenmark;1,09;7
+A127;Gemüsebrühe;2,89;7
+A128;Tütensuppe;1,19;7
+A129;Speisesalz;0,79;7
+A130;Pfeffer schwarz gemahlen;2,59;7
+A131;Paprikapulver edelsüß;2,39;7
+A132;Ketchup;1,99;7
+A133;Mayonnaise;1,79;7
+A134;Senf mittelscharf;1,09;7
+A135;Sojasauce;2,59;7
+A136;Vollmilchschokolade;1,59;7
+A137;Zartbitterschokolade;1,69;7
+A138;Gummibärchen;1,59;7
+A139;Kartoffelchips;1,89;7
+A140;Salzstangen;1,29;7
+A141;Butterkekse;1,69;7
+A142;Mineralwasser;0,69;19
+A143;Orangensaft;1,79;19
+A144;Apfelsaft;1,59;19
+A145;Cola;1,49;19
+A146;Röstkaffee gemahlen;6,89;7
+A147;Schwarztee Beutel;1,79;7
+A148;Pils Bier;0,99;19
+A149;Weißwein trocken;5,59;19
+A150;Rotwein trocken;6,19;19

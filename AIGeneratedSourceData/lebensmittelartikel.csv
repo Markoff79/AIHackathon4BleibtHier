@@ -1,0 +1,151 @@
+ArtikelID;Artikelname;Kategorie;Einheit
+A001;Weizenmehl Type 405;Grundnahrungsmittel;kg
+A002;Weizenmehl Type 1050;Grundnahrungsmittel;kg
+A003;Dinkelmehl;Grundnahrungsmittel;kg
+A004;Roggenmehl Type 1150;Grundnahrungsmittel;kg
+A005;Zucker;Grundnahrungsmittel;kg
+A006;Puderzucker;Grundnahrungsmittel;250g-Packung
+A007;Brauner Zucker;Grundnahrungsmittel;kg
+A008;Basmatireis;Grundnahrungsmittel;kg
+A009;Langkornreis;Grundnahrungsmittel;kg
+A010;Milchreis;Grundnahrungsmittel;kg
+A011;Penne Nudeln;Grundnahrungsmittel;500g-Packung
+A012;Spaghetti;Grundnahrungsmittel;500g-Packung
+A013;Fusilli;Grundnahrungsmittel;500g-Packung
+A014;Lasagneplatten;Grundnahrungsmittel;250g-Packung
+A015;Haferflocken;Grundnahrungsmittel;500g-Packung
+A016;Cornflakes;Grundnahrungsmittel;375g-Packung
+A017;Müsli Früchte;Grundnahrungsmittel;750g-Packung
+A018;Couscous;Grundnahrungsmittel;500g-Packung
+A019;Rote Linsen;Grundnahrungsmittel;500g-Packung
+A020;Kichererbsen getrocknet;Grundnahrungsmittel;500g-Packung
+A021;Weiße Bohnen getrocknet;Grundnahrungsmittel;500g-Packung
+A022;Speisestärke;Grundnahrungsmittel;250g-Packung
+A023;Semmelbrösel;Grundnahrungsmittel;400g-Packung
+A024;Grieß;Grundnahrungsmittel;500g-Packung
+A025;Vollmilch 3,5%;Molkereiprodukte;Liter
+A026;Fettarme Milch 1,5%;Molkereiprodukte;Liter
+A027;Haltbare Milch 3,5%;Molkereiprodukte;Liter
+A028;Deutsche Markenbutter;Molkereiprodukte;250g-Packung
+A029;Süßrahmbutter;Molkereiprodukte;250g-Packung
+A030;Schlagsahne;Molkereiprodukte;200g-Becher
+A031;Saure Sahne;Molkereiprodukte;200g-Becher
+A032;Crème fraîche;Molkereiprodukte;200g-Becher
+A033;Speisequark Magerstufe;Molkereiprodukte;500g-Packung
+A034;Speisequark 40%;Molkereiprodukte;500g-Packung
+A035;Naturjoghurt 3,5%;Molkereiprodukte;500g-Becher
+A036;Fruchtjoghurt Erdbeere;Molkereiprodukte;150g-Becher
+A037;Gouda jung;Molkereiprodukte;kg
+A038;Gouda mittelalt;Molkereiprodukte;kg
+A039;Emmentaler;Molkereiprodukte;kg
+A040;Bergkäse;Molkereiprodukte;kg
+A041;Mozzarella;Molkereiprodukte;125g-Packung
+A042;Frischkäse Natur;Molkereiprodukte;200g-Packung
+A043;Butterkäse;Molkereiprodukte;kg
+A044;Camembert;Molkereiprodukte;200g-Packung
+A045;Feta;Molkereiprodukte;200g-Packung
+A046;Parmesan gerieben;Molkereiprodukte;100g-Packung
+A047;Schmelzkäse Scheiben;Molkereiprodukte;200g-Packung
+A048;Eier Größe M (10er);Eier;Packung
+A049;Eier Größe L (10er);Eier;Packung
+A050;Bio-Eier (6er);Eier;Packung
+A051;Tomaten;Obst & Gemüse;kg
+A052;Cherrytomaten;Obst & Gemüse;250g-Schale
+A053;Salatgurke;Obst & Gemüse;Stück
+A054;Kartoffeln festkochend;Obst & Gemüse;kg
+A055;Kartoffeln mehligkochend;Obst & Gemüse;kg
+A056;Zwiebeln;Obst & Gemüse;kg
+A057;Rote Zwiebeln;Obst & Gemüse;kg
+A058;Knoblauch;Obst & Gemüse;200g-Netz
+A059;Möhren;Obst & Gemüse;kg
+A060;Paprika rot;Obst & Gemüse;kg
+A061;Paprika gelb;Obst & Gemüse;kg
+A062;Zucchini;Obst & Gemüse;kg
+A063;Aubergine;Obst & Gemüse;Stück
+A064;Brokkoli;Obst & Gemüse;Stück
+A065;Blumenkohl;Obst & Gemüse;Stück
+A066;Champignons;Obst & Gemüse;250g-Schale
+A067;Eisbergsalat;Obst & Gemüse;Stück
+A068;Feldsalat;Obst & Gemüse;150g-Beutel
+A069;Spinat frisch;Obst & Gemüse;500g-Beutel
+A070;Lauch;Obst & Gemüse;kg
+A071;Sellerie;Obst & Gemüse;Stück
+A072;Äpfel Elstar;Obst & Gemüse;kg
+A073;Äpfel Gala;Obst & Gemüse;kg
+A074;Bananen;Obst & Gemüse;kg
+A075;Birnen;Obst & Gemüse;kg
+A076;Orangen;Obst & Gemüse;kg
+A077;Zitronen;Obst & Gemüse;kg
+A078;Weintrauben hell;Obst & Gemüse;kg
+A079;Erdbeeren;Obst & Gemüse;500g-Schale
+A080;Heidelbeeren;Obst & Gemüse;125g-Schale
+A081;Ananas;Obst & Gemüse;Stück
+A082;Avocado;Obst & Gemüse;Stück
+A083;Mango;Obst & Gemüse;Stück
+A084;Kiwi;Obst & Gemüse;kg
+A085;Hähnchenbrustfilet;Fleisch & Geflügel;kg
+A086;Hähnchenschenkel;Fleisch & Geflügel;kg
+A087;Putenbrustfilet;Fleisch & Geflügel;kg
+A088;Rinderhackfleisch;Fleisch & Geflügel;kg
+A089;Gemischtes Hackfleisch;Fleisch & Geflügel;kg
+A090;Schweineschnitzel;Fleisch & Geflügel;kg
+A091;Schweinefilet;Fleisch & Geflügel;kg
+A092;Rindergulasch;Fleisch & Geflügel;kg
+A093;Rinderrouladen;Fleisch & Geflügel;kg
+A094;Schweinebauch;Fleisch & Geflügel;kg
+A095;Lammkoteletts;Fleisch & Geflügel;kg
+A096;Gekochter Schinken;Wurst & Aufschnitt;kg
+A097;Salami;Wurst & Aufschnitt;kg
+A098;Lyoner;Wurst & Aufschnitt;kg
+A099;Leberwurst;Wurst & Aufschnitt;kg
+A100;Teewurst;Wurst & Aufschnitt;kg
+A101;Mortadella;Wurst & Aufschnitt;kg
+A102;Bratwurst roh;Wurst & Aufschnitt;kg
+A103;Wiener Würstchen;Wurst & Aufschnitt;400g-Packung
+A104;Bacon;Wurst & Aufschnitt;200g-Packung
+A105;Lachsfilet;Fisch & Meeresfrüchte;kg
+A106;Forellenfilet;Fisch & Meeresfrüchte;kg
+A107;Kabeljaufilet;Fisch & Meeresfrüchte;kg
+A108;Thunfisch in Dosen;Fisch & Meeresfrüchte;185g-Dose
+A109;Garnelen TK;Fisch & Meeresfrüchte;250g-Packung
+A110;Räucherlachs;Fisch & Meeresfrüchte;100g-Packung
+A111;Roggenmischbrot;Backwaren;500g-Laib
+A112;Vollkornbrot;Backwaren;500g-Laib
+A113;Toastbrot;Backwaren;500g-Packung
+A114;Brötchen;Backwaren;Stück
+A115;Croissant;Backwaren;Stück
+A116;Baguette;Backwaren;Stück
+A117;Sonnenblumenöl;Öle & Fette;Liter
+A118;Rapsöl;Öle & Fette;Liter
+A119;Olivenöl nativ;Öle & Fette;Liter
+A120;Margarine;Öle & Fette;500g-Becher
+A121;Kokosöl;Öle & Fette;400ml-Glas
+A122;Gehackte Tomaten Dose;Konserven & Fertiggerichte;400g-Dose
+A123;Mais Dose;Konserven & Fertiggerichte;285g-Dose
+A124;Erbsen Dose;Konserven & Fertiggerichte;400g-Dose
+A125;Kidneybohnen Dose;Konserven & Fertiggerichte;400g-Dose
+A126;Tomatenmark;Konserven & Fertiggerichte;200g-Tube
+A127;Gemüsebrühe;Konserven & Fertiggerichte;250g-Dose
+A128;Tütensuppe;Konserven & Fertiggerichte;Beutel
+A129;Speisesalz;Gewürze & Saucen;500g-Packung
+A130;Pfeffer schwarz gemahlen;Gewürze & Saucen;100g-Streuer
+A131;Paprikapulver edelsüß;Gewürze & Saucen;100g-Streuer
+A132;Ketchup;Gewürze & Saucen;500ml-Flasche
+A133;Mayonnaise;Gewürze & Saucen;250ml-Glas
+A134;Senf mittelscharf;Gewürze & Saucen;250ml-Glas
+A135;Sojasauce;Gewürze & Saucen;250ml-Flasche
+A136;Vollmilchschokolade;Süßwaren & Snacks;100g-Tafel
+A137;Zartbitterschokolade;Süßwaren & Snacks;100g-Tafel
+A138;Gummibärchen;Süßwaren & Snacks;200g-Beutel
+A139;Kartoffelchips;Süßwaren & Snacks;175g-Beutel
+A140;Salzstangen;Süßwaren & Snacks;250g-Packung
+A141;Butterkekse;Süßwaren & Snacks;200g-Packung
+A142;Mineralwasser;Getränke;1,5L-Flasche
+A143;Orangensaft;Getränke;Liter
+A144;Apfelsaft;Getränke;Liter
+A145;Cola;Getränke;1,5L-Flasche
+A146;Röstkaffee gemahlen;Getränke;500g-Packung
+A147;Schwarztee Beutel;Getränke;25er-Packung
+A148;Pils Bier;Alkoholische Getränke;0,5L-Flasche
+A149;Weißwein trocken;Alkoholische Getränke;0,75L-Flasche
+A150;Rotwein trocken;Alkoholische Getränke;0,75L-Flasche

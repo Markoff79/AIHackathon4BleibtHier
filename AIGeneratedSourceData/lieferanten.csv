@@ -1,0 +1,285 @@
+LieferantID;Lieferant;ArtikelID;Artikelname;EK_Preis_EUR;Mindestbestellmenge;Lieferzeit_Tage
+L01;Großhandel Nord GmbH;A001;Weizenmehl Type 405;0,45;20;2
+L06;TrockenSortiment24 GmbH;A001;Weizenmehl Type 405;0,48;30;3
+L01;Großhandel Nord GmbH;A002;Weizenmehl Type 1050;0,49;20;2
+L06;TrockenSortiment24 GmbH;A002;Weizenmehl Type 1050;0,52;30;3
+L01;Großhandel Nord GmbH;A003;Dinkelmehl;1,10;20;2
+L06;TrockenSortiment24 GmbH;A003;Dinkelmehl;1,18;30;3
+L01;Großhandel Nord GmbH;A004;Roggenmehl Type 1150;0,65;20;2
+L06;TrockenSortiment24 GmbH;A004;Roggenmehl Type 1150;0,70;30;3
+L01;Großhandel Nord GmbH;A005;Zucker;0,79;20;2
+L06;TrockenSortiment24 GmbH;A005;Zucker;0,85;30;3
+L01;Großhandel Nord GmbH;A006;Puderzucker;0,55;20;2
+L06;TrockenSortiment24 GmbH;A006;Puderzucker;0,59;30;3
+L01;Großhandel Nord GmbH;A007;Brauner Zucker;1,20;20;2
+L06;TrockenSortiment24 GmbH;A007;Brauner Zucker;1,28;30;3
+L01;Großhandel Nord GmbH;A008;Basmatireis;1,95;20;2
+L06;TrockenSortiment24 GmbH;A008;Basmatireis;2,09;30;3
+L01;Großhandel Nord GmbH;A009;Langkornreis;1,20;20;2
+L06;TrockenSortiment24 GmbH;A009;Langkornreis;1,28;30;3
+L01;Großhandel Nord GmbH;A010;Milchreis;1,35;20;2
+L06;TrockenSortiment24 GmbH;A010;Milchreis;1,44;30;3
+L01;Großhandel Nord GmbH;A011;Penne Nudeln;0,69;20;2
+L06;TrockenSortiment24 GmbH;A011;Penne Nudeln;0,74;30;3
+L01;Großhandel Nord GmbH;A012;Spaghetti;0,69;20;2
+L06;TrockenSortiment24 GmbH;A012;Spaghetti;0,74;30;3
+L01;Großhandel Nord GmbH;A013;Fusilli;0,72;20;2
+L06;TrockenSortiment24 GmbH;A013;Fusilli;0,77;30;3
+L01;Großhandel Nord GmbH;A014;Lasagneplatten;0,85;20;2
+L06;TrockenSortiment24 GmbH;A014;Lasagneplatten;0,91;30;3
+L01;Großhandel Nord GmbH;A015;Haferflocken;0,59;20;2
+L06;TrockenSortiment24 GmbH;A015;Haferflocken;0,63;30;3
+L01;Großhandel Nord GmbH;A016;Cornflakes;1,05;20;2
+L06;TrockenSortiment24 GmbH;A016;Cornflakes;1,12;30;3
+L01;Großhandel Nord GmbH;A017;Müsli Früchte;1,79;20;2
+L06;TrockenSortiment24 GmbH;A017;Müsli Früchte;1,92;30;3
+L01;Großhandel Nord GmbH;A018;Couscous;1,15;20;2
+L06;TrockenSortiment24 GmbH;A018;Couscous;1,23;30;3
+L01;Großhandel Nord GmbH;A019;Rote Linsen;1,25;20;2
+L06;TrockenSortiment24 GmbH;A019;Rote Linsen;1,34;30;3
+L01;Großhandel Nord GmbH;A020;Kichererbsen getrocknet;1,10;20;2
+L06;TrockenSortiment24 GmbH;A020;Kichererbsen getrocknet;1,18;30;3
+L01;Großhandel Nord GmbH;A021;Weiße Bohnen getrocknet;1,05;20;2
+L06;TrockenSortiment24 GmbH;A021;Weiße Bohnen getrocknet;1,12;30;3
+L01;Großhandel Nord GmbH;A022;Speisestärke;0,49;20;2
+L06;TrockenSortiment24 GmbH;A022;Speisestärke;0,52;30;3
+L01;Großhandel Nord GmbH;A023;Semmelbrösel;0,69;20;2
+L06;TrockenSortiment24 GmbH;A023;Semmelbrösel;0,74;30;3
+L01;Großhandel Nord GmbH;A024;Grieß;0,65;20;2
+L06;TrockenSortiment24 GmbH;A024;Grieß;0,70;30;3
+L03;Molkerei Alpenland;A025;Vollmilch 3,5%;0,72;24;1
+L07;Käsekontor Rheinland;A025;Vollmilch 3,5%;0,76;8;2
+L03;Molkerei Alpenland;A026;Fettarme Milch 1,5%;0,69;24;1
+L07;Käsekontor Rheinland;A026;Fettarme Milch 1,5%;0,73;8;2
+L03;Molkerei Alpenland;A027;Haltbare Milch 3,5%;0,75;24;1
+L07;Käsekontor Rheinland;A027;Haltbare Milch 3,5%;0,80;8;2
+L03;Molkerei Alpenland;A028;Deutsche Markenbutter;1,55;24;1
+L07;Käsekontor Rheinland;A028;Deutsche Markenbutter;1,64;8;2
+L03;Molkerei Alpenland;A029;Süßrahmbutter;1,65;24;1
+L07;Käsekontor Rheinland;A029;Süßrahmbutter;1,75;8;2
+L03;Molkerei Alpenland;A030;Schlagsahne;0,65;24;1
+L07;Käsekontor Rheinland;A030;Schlagsahne;0,69;8;2
+L03;Molkerei Alpenland;A031;Saure Sahne;0,45;24;1
+L07;Käsekontor Rheinland;A031;Saure Sahne;0,48;8;2
+L03;Molkerei Alpenland;A032;Crème fraîche;0,75;24;1
+L07;Käsekontor Rheinland;A032;Crème fraîche;0,80;8;2
+L03;Molkerei Alpenland;A033;Speisequark Magerstufe;0,75;24;1
+L07;Käsekontor Rheinland;A033;Speisequark Magerstufe;0,80;8;2
+L03;Molkerei Alpenland;A034;Speisequark 40%;0,95;24;1
+L07;Käsekontor Rheinland;A034;Speisequark 40%;1,01;8;2
+L03;Molkerei Alpenland;A035;Naturjoghurt 3,5%;0,48;24;1
+L07;Käsekontor Rheinland;A035;Naturjoghurt 3,5%;0,51;8;2
+L03;Molkerei Alpenland;A036;Fruchtjoghurt Erdbeere;0,35;24;1
+L07;Käsekontor Rheinland;A036;Fruchtjoghurt Erdbeere;0,37;8;2
+L03;Molkerei Alpenland;A037;Gouda jung;6,20;24;1
+L07;Käsekontor Rheinland;A037;Gouda jung;6,57;8;2
+L03;Molkerei Alpenland;A038;Gouda mittelalt;6,80;24;1
+L07;Käsekontor Rheinland;A038;Gouda mittelalt;7,21;8;2
+L03;Molkerei Alpenland;A039;Emmentaler;7,50;24;1
+L07;Käsekontor Rheinland;A039;Emmentaler;7,95;8;2
+L03;Molkerei Alpenland;A040;Bergkäse;9,20;24;1
+L07;Käsekontor Rheinland;A040;Bergkäse;9,75;8;2
+L03;Molkerei Alpenland;A041;Mozzarella;0,59;24;1
+L07;Käsekontor Rheinland;A041;Mozzarella;0,63;8;2
+L03;Molkerei Alpenland;A042;Frischkäse Natur;0,89;24;1
+L07;Käsekontor Rheinland;A042;Frischkäse Natur;0,94;8;2
+L03;Molkerei Alpenland;A043;Butterkäse;6,50;24;1
+L07;Käsekontor Rheinland;A043;Butterkäse;6,89;8;2
+L03;Molkerei Alpenland;A044;Camembert;1,15;24;1
+L07;Käsekontor Rheinland;A044;Camembert;1,22;8;2
+L03;Molkerei Alpenland;A045;Feta;1,25;24;1
+L07;Käsekontor Rheinland;A045;Feta;1,33;8;2
+L03;Molkerei Alpenland;A046;Parmesan gerieben;1,95;24;1
+L07;Käsekontor Rheinland;A046;Parmesan gerieben;2,07;8;2
+L03;Molkerei Alpenland;A047;Schmelzkäse Scheiben;1,05;24;1
+L07;Käsekontor Rheinland;A047;Schmelzkäse Scheiben;1,11;8;2
+L01;Großhandel Nord GmbH;A048;Eier Größe M (10er);1,85;20;2
+L05;BioBauernhof Sonnenacker;A048;Eier Größe M (10er);2,41;10;3
+L01;Großhandel Nord GmbH;A049;Eier Größe L (10er);2,15;20;2
+L05;BioBauernhof Sonnenacker;A049;Eier Größe L (10er);2,79;10;3
+L05;BioBauernhof Sonnenacker;A050;Bio-Eier (6er);2,10;10;3
+L02;FrischeKontor AG;A051;Tomaten;1,80;15;1
+L05;BioBauernhof Sonnenacker;A051;Tomaten;2,34;10;3
+L02;FrischeKontor AG;A052;Cherrytomaten;0,99;15;1
+L05;BioBauernhof Sonnenacker;A052;Cherrytomaten;1,29;10;3
+L02;FrischeKontor AG;A053;Salatgurke;0,55;15;1
+L05;BioBauernhof Sonnenacker;A053;Salatgurke;0,72;10;3
+L02;FrischeKontor AG;A054;Kartoffeln festkochend;0,65;15;1
+L05;BioBauernhof Sonnenacker;A054;Kartoffeln festkochend;0,85;10;3
+L02;FrischeKontor AG;A055;Kartoffeln mehligkochend;0,62;15;1
+L05;BioBauernhof Sonnenacker;A055;Kartoffeln mehligkochend;0,81;10;3
+L02;FrischeKontor AG;A056;Zwiebeln;0,58;15;1
+L05;BioBauernhof Sonnenacker;A056;Zwiebeln;0,75;10;3
+L02;FrischeKontor AG;A057;Rote Zwiebeln;0,75;15;1
+L05;BioBauernhof Sonnenacker;A057;Rote Zwiebeln;0,98;10;3
+L02;FrischeKontor AG;A058;Knoblauch;0,89;15;1
+L05;BioBauernhof Sonnenacker;A058;Knoblauch;1,16;10;3
+L02;FrischeKontor AG;A059;Möhren;0,69;15;1
+L05;BioBauernhof Sonnenacker;A059;Möhren;0,90;10;3
+L02;FrischeKontor AG;A060;Paprika rot;2,20;15;1
+L05;BioBauernhof Sonnenacker;A060;Paprika rot;2,86;10;3
+L02;FrischeKontor AG;A061;Paprika gelb;2,30;15;1
+L05;BioBauernhof Sonnenacker;A061;Paprika gelb;2,99;10;3
+L02;FrischeKontor AG;A062;Zucchini;1,60;15;1
+L05;BioBauernhof Sonnenacker;A062;Zucchini;2,08;10;3
+L02;FrischeKontor AG;A063;Aubergine;0,79;15;1
+L05;BioBauernhof Sonnenacker;A063;Aubergine;1,03;10;3
+L02;FrischeKontor AG;A064;Brokkoli;0,99;15;1
+L05;BioBauernhof Sonnenacker;A064;Brokkoli;1,29;10;3
+L02;FrischeKontor AG;A065;Blumenkohl;1,10;15;1
+L05;BioBauernhof Sonnenacker;A065;Blumenkohl;1,43;10;3
+L02;FrischeKontor AG;A066;Champignons;0,99;15;1
+L05;BioBauernhof Sonnenacker;A066;Champignons;1,29;10;3
+L02;FrischeKontor AG;A067;Eisbergsalat;0,79;15;1
+L05;BioBauernhof Sonnenacker;A067;Eisbergsalat;1,03;10;3
+L02;FrischeKontor AG;A068;Feldsalat;0,99;15;1
+L05;BioBauernhof Sonnenacker;A068;Feldsalat;1,29;10;3
+L02;FrischeKontor AG;A069;Spinat frisch;1,29;15;1
+L05;BioBauernhof Sonnenacker;A069;Spinat frisch;1,68;10;3
+L02;FrischeKontor AG;A070;Lauch;1,40;15;1
+L05;BioBauernhof Sonnenacker;A070;Lauch;1,82;10;3
+L02;FrischeKontor AG;A071;Sellerie;0,99;15;1
+L05;BioBauernhof Sonnenacker;A071;Sellerie;1,29;10;3
+L02;FrischeKontor AG;A072;Äpfel Elstar;1,25;15;1
+L05;BioBauernhof Sonnenacker;A072;Äpfel Elstar;1,62;10;3
+L02;FrischeKontor AG;A073;Äpfel Gala;1,35;15;1
+L05;BioBauernhof Sonnenacker;A073;Äpfel Gala;1,76;10;3
+L02;FrischeKontor AG;A074;Bananen;1,10;15;1
+L05;BioBauernhof Sonnenacker;A074;Bananen;1,43;10;3
+L02;FrischeKontor AG;A075;Birnen;1,45;15;1
+L05;BioBauernhof Sonnenacker;A075;Birnen;1,89;10;3
+L02;FrischeKontor AG;A076;Orangen;1,30;15;1
+L05;BioBauernhof Sonnenacker;A076;Orangen;1,69;10;3
+L02;FrischeKontor AG;A077;Zitronen;1,60;15;1
+L05;BioBauernhof Sonnenacker;A077;Zitronen;2,08;10;3
+L02;FrischeKontor AG;A078;Weintrauben hell;2,20;15;1
+L05;BioBauernhof Sonnenacker;A078;Weintrauben hell;2,86;10;3
+L02;FrischeKontor AG;A079;Erdbeeren;1,99;15;1
+L05;BioBauernhof Sonnenacker;A079;Erdbeeren;2,59;10;3
+L02;FrischeKontor AG;A080;Heidelbeeren;1,49;15;1
+L05;BioBauernhof Sonnenacker;A080;Heidelbeeren;1,94;10;3
+L02;FrischeKontor AG;A081;Ananas;1,49;15;1
+L05;BioBauernhof Sonnenacker;A081;Ananas;1,94;10;3
+L02;FrischeKontor AG;A082;Avocado;0,89;15;1
+L05;BioBauernhof Sonnenacker;A082;Avocado;1,16;10;3
+L02;FrischeKontor AG;A083;Mango;1,19;15;1
+L05;BioBauernhof Sonnenacker;A083;Mango;1,55;10;3
+L02;FrischeKontor AG;A084;Kiwi;2,10;15;1
+L05;BioBauernhof Sonnenacker;A084;Kiwi;2,73;10;3
+L04;Metzgerei Wagner;A085;Hähnchenbrustfilet;5,90;5;1
+L08;Fleischwerk Ostmann;A085;Hähnchenbrustfilet;6,20;10;2
+L04;Metzgerei Wagner;A086;Hähnchenschenkel;3,20;5;1
+L08;Fleischwerk Ostmann;A086;Hähnchenschenkel;3,36;10;2
+L04;Metzgerei Wagner;A087;Putenbrustfilet;6,50;5;1
+L08;Fleischwerk Ostmann;A087;Putenbrustfilet;6,83;10;2
+L04;Metzgerei Wagner;A088;Rinderhackfleisch;6,50;5;1
+L08;Fleischwerk Ostmann;A088;Rinderhackfleisch;6,83;10;2
+L04;Metzgerei Wagner;A089;Gemischtes Hackfleisch;5,20;5;1
+L08;Fleischwerk Ostmann;A089;Gemischtes Hackfleisch;5,46;10;2
+L04;Metzgerei Wagner;A090;Schweineschnitzel;5,80;5;1
+L08;Fleischwerk Ostmann;A090;Schweineschnitzel;6,09;10;2
+L04;Metzgerei Wagner;A091;Schweinefilet;7,20;5;1
+L08;Fleischwerk Ostmann;A091;Schweinefilet;7,56;10;2
+L04;Metzgerei Wagner;A092;Rindergulasch;8,50;5;1
+L08;Fleischwerk Ostmann;A092;Rindergulasch;8,93;10;2
+L04;Metzgerei Wagner;A093;Rinderrouladen;9,20;5;1
+L08;Fleischwerk Ostmann;A093;Rinderrouladen;9,66;10;2
+L04;Metzgerei Wagner;A094;Schweinebauch;4,20;5;1
+L08;Fleischwerk Ostmann;A094;Schweinebauch;4,41;10;2
+L04;Metzgerei Wagner;A095;Lammkoteletts;12,50;5;1
+L08;Fleischwerk Ostmann;A095;Lammkoteletts;13,12;10;2
+L04;Metzgerei Wagner;A096;Gekochter Schinken;8,90;5;1
+L08;Fleischwerk Ostmann;A096;Gekochter Schinken;9,35;10;2
+L04;Metzgerei Wagner;A097;Salami;9,50;5;1
+L08;Fleischwerk Ostmann;A097;Salami;9,97;10;2
+L04;Metzgerei Wagner;A098;Lyoner;5,50;5;1
+L08;Fleischwerk Ostmann;A098;Lyoner;5,78;10;2
+L04;Metzgerei Wagner;A099;Leberwurst;6,20;5;1
+L08;Fleischwerk Ostmann;A099;Leberwurst;6,51;10;2
+L04;Metzgerei Wagner;A100;Teewurst;7,80;5;1
+L08;Fleischwerk Ostmann;A100;Teewurst;8,19;10;2
+L04;Metzgerei Wagner;A101;Mortadella;5,90;5;1
+L08;Fleischwerk Ostmann;A101;Mortadella;6,20;10;2
+L04;Metzgerei Wagner;A102;Bratwurst roh;5,20;5;1
+L08;Fleischwerk Ostmann;A102;Bratwurst roh;5,46;10;2
+L04;Metzgerei Wagner;A103;Wiener Würstchen;1,79;5;1
+L08;Fleischwerk Ostmann;A103;Wiener Würstchen;1,88;10;2
+L04;Metzgerei Wagner;A104;Bacon;1,49;5;1
+L08;Fleischwerk Ostmann;A104;Bacon;1,56;10;2
+L09;Nordsee Fisch GmbH;A105;Lachsfilet;14,50;5;1
+L09;Nordsee Fisch GmbH;A106;Forellenfilet;12,00;5;1
+L09;Nordsee Fisch GmbH;A107;Kabeljaufilet;11,50;5;1
+L09;Nordsee Fisch GmbH;A108;Thunfisch in Dosen;1,25;5;1
+L09;Nordsee Fisch GmbH;A109;Garnelen TK;3,90;5;1
+L09;Nordsee Fisch GmbH;A110;Räucherlachs;2,49;5;1
+L10;Bäckerei Körnig;A111;Roggenmischbrot;1,49;20;1
+L10;Bäckerei Körnig;A112;Vollkornbrot;1,69;20;1
+L10;Bäckerei Körnig;A113;Toastbrot;0,89;20;1
+L10;Bäckerei Körnig;A114;Brötchen;0,30;20;1
+L10;Bäckerei Körnig;A115;Croissant;0,55;20;1
+L10;Bäckerei Körnig;A116;Baguette;0,69;20;1
+L01;Großhandel Nord GmbH;A117;Sonnenblumenöl;1,49;20;2
+L06;TrockenSortiment24 GmbH;A117;Sonnenblumenöl;1,59;30;3
+L01;Großhandel Nord GmbH;A118;Rapsöl;1,55;20;2
+L06;TrockenSortiment24 GmbH;A118;Rapsöl;1,66;30;3
+L01;Großhandel Nord GmbH;A119;Olivenöl nativ;4,90;20;2
+L06;TrockenSortiment24 GmbH;A119;Olivenöl nativ;5,24;30;3
+L01;Großhandel Nord GmbH;A120;Margarine;0,99;20;2
+L06;TrockenSortiment24 GmbH;A120;Margarine;1,06;30;3
+L01;Großhandel Nord GmbH;A121;Kokosöl;2,90;20;2
+L06;TrockenSortiment24 GmbH;A121;Kokosöl;3,10;30;3
+L01;Großhandel Nord GmbH;A122;Gehackte Tomaten Dose;0,65;20;2
+L06;TrockenSortiment24 GmbH;A122;Gehackte Tomaten Dose;0,70;30;3
+L01;Großhandel Nord GmbH;A123;Mais Dose;0,69;20;2
+L06;TrockenSortiment24 GmbH;A123;Mais Dose;0,74;30;3
+L01;Großhandel Nord GmbH;A124;Erbsen Dose;0,65;20;2
+L06;TrockenSortiment24 GmbH;A124;Erbsen Dose;0,70;30;3
+L01;Großhandel Nord GmbH;A125;Kidneybohnen Dose;0,75;20;2
+L06;TrockenSortiment24 GmbH;A125;Kidneybohnen Dose;0,80;30;3
+L01;Großhandel Nord GmbH;A126;Tomatenmark;0,55;20;2
+L06;TrockenSortiment24 GmbH;A126;Tomatenmark;0,59;30;3
+L01;Großhandel Nord GmbH;A127;Gemüsebrühe;1,49;20;2
+L06;TrockenSortiment24 GmbH;A127;Gemüsebrühe;1,59;30;3
+L01;Großhandel Nord GmbH;A128;Tütensuppe;0,59;20;2
+L06;TrockenSortiment24 GmbH;A128;Tütensuppe;0,63;30;3
+L01;Großhandel Nord GmbH;A129;Speisesalz;0,39;20;2
+L06;TrockenSortiment24 GmbH;A129;Speisesalz;0,42;30;3
+L01;Großhandel Nord GmbH;A130;Pfeffer schwarz gemahlen;1,29;20;2
+L06;TrockenSortiment24 GmbH;A130;Pfeffer schwarz gemahlen;1,38;30;3
+L01;Großhandel Nord GmbH;A131;Paprikapulver edelsüß;1,19;20;2
+L06;TrockenSortiment24 GmbH;A131;Paprikapulver edelsüß;1,27;30;3
+L01;Großhandel Nord GmbH;A132;Ketchup;0,99;20;2
+L06;TrockenSortiment24 GmbH;A132;Ketchup;1,06;30;3
+L01;Großhandel Nord GmbH;A133;Mayonnaise;0,89;20;2
+L06;TrockenSortiment24 GmbH;A133;Mayonnaise;0,95;30;3
+L01;Großhandel Nord GmbH;A134;Senf mittelscharf;0,55;20;2
+L06;TrockenSortiment24 GmbH;A134;Senf mittelscharf;0,59;30;3
+L01;Großhandel Nord GmbH;A135;Sojasauce;1,29;20;2
+L06;TrockenSortiment24 GmbH;A135;Sojasauce;1,38;30;3
+L01;Großhandel Nord GmbH;A136;Vollmilchschokolade;0,79;20;2
+L06;TrockenSortiment24 GmbH;A136;Vollmilchschokolade;0,85;30;3
+L01;Großhandel Nord GmbH;A137;Zartbitterschokolade;0,85;20;2
+L06;TrockenSortiment24 GmbH;A137;Zartbitterschokolade;0,91;30;3
+L01;Großhandel Nord GmbH;A138;Gummibärchen;0,79;20;2
+L06;TrockenSortiment24 GmbH;A138;Gummibärchen;0,85;30;3
+L01;Großhandel Nord GmbH;A139;Kartoffelchips;0,99;20;2
+L06;TrockenSortiment24 GmbH;A139;Kartoffelchips;1,06;30;3
+L01;Großhandel Nord GmbH;A140;Salzstangen;0,65;20;2
+L06;TrockenSortiment24 GmbH;A140;Salzstangen;0,70;30;3
+L01;Großhandel Nord GmbH;A141;Butterkekse;0,85;20;2
+L06;TrockenSortiment24 GmbH;A141;Butterkekse;0,91;30;3
+L01;Großhandel Nord GmbH;A142;Mineralwasser;0,35;20;2
+L11;Getränke Paulsen;A142;Mineralwasser;0,36;24;2
+L01;Großhandel Nord GmbH;A143;Orangensaft;0,95;20;2
+L11;Getränke Paulsen;A143;Orangensaft;0,99;24;2
+L01;Großhandel Nord GmbH;A144;Apfelsaft;0,85;20;2
+L11;Getränke Paulsen;A144;Apfelsaft;0,88;24;2
+L01;Großhandel Nord GmbH;A145;Cola;0,79;20;2
+L11;Getränke Paulsen;A145;Cola;0,82;24;2
+L01;Großhandel Nord GmbH;A146;Röstkaffee gemahlen;3,80;20;2
+L11;Getränke Paulsen;A146;Röstkaffee gemahlen;3,95;24;2
+L01;Großhandel Nord GmbH;A147;Schwarztee Beutel;0,99;20;2
+L11;Getränke Paulsen;A147;Schwarztee Beutel;1,03;24;2
+L11;Getränke Paulsen;A148;Pils Bier;0,55;24;2
+L11;Getränke Paulsen;A149;Weißwein trocken;3,20;24;2
+L11;Getränke Paulsen;A150;Rotwein trocken;3,50;24;2
